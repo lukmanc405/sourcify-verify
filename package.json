@@ -1,0 +1,39 @@
+{
+  "name": "sourcify-verify",
+  "version": "0.1.0",
+  "description": "Keyless CLI to check and verify Solidity contracts on Sourcify across 400+ EVM chains",
+  "type": "module",
+  "bin": {
+    "sourcify-verify": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/cli.ts",
+    "test": "node --test --import tsx test/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "sourcify",
+    "solidity",
+    "ethereum",
+    "evm",
+    "contract-verification",
+    "cli",
+    "web3"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "kleur": "^4.1.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}
